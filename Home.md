@@ -1,7 +1,3 @@
-## Wireframes
----
-![Wireframe](wireframe.png)
-
 ## Architecture and Technologies
 ---
 This project will be implemented with the following techologies
